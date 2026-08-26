@@ -42,6 +42,8 @@ Once you save the file in VS Code, run these commands in your terminal:
 git add README.md
 git commit -m "docs: finalize README with Swagger screenshot and AI rematch"
 git push origin main![Uploading Screenshot 2026-08-26 150654.png…]()
+
+
 <img width="901" height="688" alt="Screenshot 2026-08-26 153550" src="https://github.com/user-attachments/assets/b3841363-49f7-4e53-a347-17e0e86a35b6" />
 <img width="1466" height="178" alt="Screenshot 2026-08-26 151541" src="https://github.com/user-attachments/assets/7360d11a-c5da-458e-b505-fa75b3d7ad65" />
 <img width="1816" height="930" alt="Screenshot 2026-08-26 151325" src="https://github.com/user-attachments/assets/18518e92-c788-453d-bb6e-5b9d866f33fb" />
