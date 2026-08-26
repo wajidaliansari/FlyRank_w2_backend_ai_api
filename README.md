@@ -14,10 +14,6 @@ uvicorn main:app --reload
 ## Test via Swagger UI:
 Open http://localhost:8000/docs in your browser.
 
-## Endpoints
-
-EndpointsMethodPathDescriptionStatus CodesGET/API metadata and version200GET/healthServer health check200GET/tasksList all tasks200GET/tasks/{task_id}Get a single task by ID200, 404POST/tasksCreate a new task201, 400PUT/tasks/{task_id}Update an existing task200, 400, 404DELETE/tasks/{task_id}Remove a task204, 404
-
 ## Output
 curl -i http://localhost:8000/health
 
